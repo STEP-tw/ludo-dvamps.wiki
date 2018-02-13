@@ -71,3 +71,7 @@
 ## As a player: 
  ___I want to___ know whether i lost.
  ___So that___ i can join another game.
+
+<br>
+<br>
+[Home](Home)
