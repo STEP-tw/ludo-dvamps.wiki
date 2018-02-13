@@ -1,0 +1,1 @@
+these are instructions to game
