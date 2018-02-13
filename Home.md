@@ -1,6 +1,6 @@
 # Home page
 
-[Stories](Stroies)
+[Stories](Stories)
 
 [Models](Models)
 
