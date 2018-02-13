@@ -5,7 +5,7 @@
 
 [Stories](Stroies)
 
-[Contribution Guide](Contribution-Guide)
+[Contribution Guide](Contribution-Guide.)
 
 [Code styling guide](Code-Styling-Guide)
 
