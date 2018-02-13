@@ -1,6 +1,6 @@
-# Contributing guidelines
 
-Welcome, We are happy to see you here. We suggest you to read all guides before contributing.
+
+Welcome, we are happy to see you here. We suggest you to read all guides before contributing.
 
 ## Table of Contents
 
