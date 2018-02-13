@@ -37,7 +37,6 @@ Ludo/
 │  ├─ libTest/
 │  ├─ integration/
 │  ├─ modelTest/
-│  └─ unitTest/
 ├─ templates/
 ├─ logs/
 │  └─  *.log
