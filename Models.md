@@ -132,4 +132,4 @@
     * Add Coin
     * Remove Coin
 
-[HOME](HOME)
+[Home](HOME)
