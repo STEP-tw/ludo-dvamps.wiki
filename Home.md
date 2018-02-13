@@ -1,11 +1,13 @@
 # Home page
 
-## This is list of instructions
+
 [instructions](instructions)
 
-## See stories here.
-[stories](stroies)
+[Stories](Stroies)
 
-## Code Styling Guide.
-[Code Styling Guide](Code Styling Guide)
+[Contribution Guide](Contribution-Guide)
+
+[Code styling guide](Code-Styling-Guide)
+
+
 
