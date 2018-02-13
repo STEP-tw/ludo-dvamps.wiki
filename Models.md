@@ -38,6 +38,7 @@
     * Coins
     * Color
     * Path
+    * Event Emitter
 
   ### Behavior
     * Move Coin
@@ -51,6 +52,7 @@
     * Id
     * Color
     * Position
+    * Event Emitter
 
   ### Behavior
     * Get Position
