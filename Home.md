@@ -1,8 +1,5 @@
 # Home page
 
-
-[instructions](instructions)
-
 [Stories](Stroies)
 
 [Models](Models)
