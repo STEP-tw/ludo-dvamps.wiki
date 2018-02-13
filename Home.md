@@ -1,8 +1,11 @@
-# home page
+# Home page
 
-## see stories here.
-[stories](stroies)
-## this is list of instructions
+## This is list of instructions
 [instructions](instructions)
 
+## See stories here.
+[stories](stroies)
+
+## Code Styling Guide.
+[Code Styling Guide](Code Styling Guide)
 
