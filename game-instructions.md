@@ -1,5 +1,5 @@
-## Equipments
-`* __A Ludo board is is square with a pattern on it in the shape of a cross, each arm being divided into three adjacent columns of eight squares.  The middle squares form the destination column for each color and cannot be landed upon by other colors. The middle of the cross forms a large square which is the ‘destination’ area and which is divided into 4 home triangles, one of each color. At each corner, separate to the main circuit are colored circles (or squares) where the pieces are placed to begin.__`
+`## Equipments`
+* __A Ludo board is is square with a pattern on it in the shape of a cross, each arm being divided into three adjacent columns of eight squares.  The middle squares form the destination column for each color and cannot be landed upon by other colors. The middle of the cross forms a large square which is the ‘destination’ area and which is divided into 4 home triangles, one of each color. At each corner, separate to the main circuit are colored circles (or squares) where the pieces are placed to begin.__
 * __Counters start their circuit one square in from the end of the arm and adjacent to the starting square. Avoid modern boards which incorrectly place the first square at the end of the arm.__
 * __The starting square, the home triangle and all the destination column squares are colored to match the corresponding pieces.__
 * __Each player chooses one of the 4 colors (green, yellow, red or blue) and places the 4 pieces of that color in the corresponding starting square. A single die is thrown to determine movement.__
