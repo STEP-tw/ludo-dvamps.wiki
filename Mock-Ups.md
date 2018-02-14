@@ -1,6 +1,6 @@
 # Mock-Ups
 
-[Create Game Mock Ups](Create-Game-Mock-Ups)
+[Create Game Mock Ups](create)
 
 [Join Game Mock-Ups
 ](Join-Game-Mock-Ups
@@ -10,7 +10,7 @@
 ](Game-Board
 )
 
-## Create Game Mock-Ups
+## [create]Create Game Mock-Ups
 
 1. __Create Game Page__
 
