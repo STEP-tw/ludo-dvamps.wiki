@@ -10,7 +10,7 @@
 
   ![Create game](images/001b.jpg)
 
-* __waiting for opponent palyers to join__
+* __waiting for opponent players to join__
 
   ![Waiting Page](images/002.jpg)
 
@@ -73,7 +73,7 @@
 
   ![waiting page with all players join](images/012.jpg)
 
-* __Player gets chance to shoot others coins__<br>
+* __Player gets chance to kill others coins__<br>
   At some point of time in game, player rolls dice and with that move is able to kill some other players coin.
 
   Here the green coin us out of safe place and player Playing red gets three. Now red coin can kill green coin.
