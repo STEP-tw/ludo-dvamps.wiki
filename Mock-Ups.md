@@ -1,7 +1,5 @@
 # Mock-Ups
 
-[Create Game Mock Ups](create)
-
 [Join Game Mock-Ups
 ](Join-Game-Mock-Ups
 )
@@ -15,7 +13,7 @@
 1. __Create Game Page__
 
   ![Create game](images/001a.jpg)
- 
+
 2. __Message for invalid Game name__
 
   ![Create game](images/001b.jpg)
