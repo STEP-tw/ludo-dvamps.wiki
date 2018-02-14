@@ -7,7 +7,7 @@
 )
 
 [Game Board
-](Game-`Board
+](Game-Board
 )
 
 ## Create Game Mock Ups
