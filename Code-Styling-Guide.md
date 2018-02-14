@@ -536,7 +536,7 @@ Always put requires at top of the file to clearly illustrate a file's dependenci
 ### Getters and setters
 
 Do not use setters, they cause more problems for people who try to use your
-software than they can solve.
+software that they can solve.
 
 Feel free to use getters that are free from [side effects][sideeffect], like
 providing a length property for a collection class.
