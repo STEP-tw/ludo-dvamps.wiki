@@ -1,3 +1,3 @@
 # User Journey
 
-![user journey](./images/userJourney.jpeg)
+![user journey](/img/userJourney.jpeg)
