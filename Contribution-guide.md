@@ -50,18 +50,10 @@ Ludo/
 ```
 <h4 id="Setup"> Setup for development </h4> 
  To contribute for this project you should follow this process:-
-1. clone the repository
- ```
- > git clone https://github.com/STEP-tw/ludo-dvamps
- ```
-2. Create a softlink to pre-commit hook file from hooks folder
- ```
-  > ln -s ./pre-commit.sh .git/hooks/pre-commit
- ```
-3. Install dependencies
- ```bash
- > npm install
- ```
+
+1. clone the repository ``` https://github.com/STEP-tw/ludo-dvamps.git ```
+
+2. run ``` sh bin/setup.sh ``` command on your terminal. 
 
 <h4 id="Contribution"> Contribution </h4>
 
