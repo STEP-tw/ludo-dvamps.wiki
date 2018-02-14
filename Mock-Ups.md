@@ -16,15 +16,15 @@
 
   ![Create game](images/001a.jpg)
  
-2. __message for invalid Game name__
+2. __Message for invalid Game name__
 
   ![Create game](images/001b.jpg)
 
-3. __waiting for opponent players to join__
+3. __Waiting for opponent players to join__
 
   ![Waiting Page](images/002.jpg)
 
-4. __countdown for starting Game__
+4. __Countdown for starting Game__
 
   ![waiting page with all players join](images/003a.jpg)
 
@@ -34,7 +34,7 @@
 
 ## Join Game Mock-Ups
 
-1. __player clicks on join Game__
+1. __Player clicks on join Game__
 
   ![waiting page with all players join](images/006.jpg)
 
@@ -48,7 +48,7 @@
 
   ![waiting page with all players join](images/008.jpg)
 
-4. __waiting page with all previously joined players __
+4. __Waiting page with all previously joined players __
 
   ![waiting page with all players join](images/009.jpg)
 
@@ -83,7 +83,7 @@
 
   ![waiting page with all players join](images/012.jpg)
 
-4. __Player gets chance to shoot others coins__<br>
+4. __Player gets chance to kill others coins__<br>
   At some point in time in the game, the player rolls dice and with that move is able to kill some other players coin.
 
   Here the green coin us out of safe place and player Playing red gets three. Now red coin can kill green coin.
@@ -104,7 +104,7 @@
 
   ![waiting page with all players join](images/015.jpg)
 
-7. __coins at safe place__<br>
+7. __Coins at safe place__<br>
   More than one coin of different colors may belong at the same place if the place is safe.
 
   The player with red color moves his coin to the safe place. At the same safe place, there is already a yellow coin. But both coins remains there because it's a safe place.
@@ -119,7 +119,7 @@
 
   ![waiting page with all players join](images/017.jpg)
 
-9. __player Won__<br>
+9. __Player Won__<br>
   First Player who take all their coins to the destination is the winner.
 
   The player playing red won the game.
