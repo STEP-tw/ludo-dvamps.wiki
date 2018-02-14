@@ -1,12 +1,14 @@
 # Models
 
-## Games
+## Games Manager
 
   ### State
     * Running Games
 
   ### Behavior
     * Create Game
+    * Get Available Games
+    * Does Game Exist
     * Get Game
     * Finish Game
 
@@ -23,6 +25,8 @@
     * Generate Cells
     * Generate Path
     * Add Player
+    * Does Player Exist
+    * Get Players Name
     * Start
     * Roll Dice
     * Update Current Player
