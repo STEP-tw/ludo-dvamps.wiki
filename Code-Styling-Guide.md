@@ -63,7 +63,7 @@ of a file. Windows-style newlines (`\r\n`) are forbidden inside any repository.
 ### No trailing whitespace
 
 Just like you brush your teeth after every meal, you clean up any trailing
-whitespace in your JS files before committing. Otherwise the rotten smell of
+whitespace in your JS files before committing. Otherwise, the rotten smell of
 careless neglect will eventually drive away contributors and/or co-workers.
 
 ### Use Semicolons
@@ -79,7 +79,7 @@ cheap syntactic pleasures.
 ### 80 characters per line
 
 Limit your lines to 80 characters. Yes, screens have gotten much bigger over the
-last few years, but your brain has not. Use the additional room for split screen,
+last few years, but your brain has not. Use the additional room for the split screen,
 your editor supports that, right?
 
 ### Use single quotes
@@ -123,7 +123,7 @@ Also, notice the use of whitespace before and after the condition statement.
 
 <h3 id="String-interpolation"> String interpolation </h3>
 
-If you want to concat or print more than one variable with strings then  use String interpolation.
+If you want to concat or print more than one variable with strings then use String interpolation.
 ```js
   let name = "pragya";
   let age = 20;
@@ -137,7 +137,7 @@ If you want to concat or print more than one variable with strings then  use Str
 
 ### Use lowerCamelCase for variables, properties and function names
 
-`Variables, properties  and function names` should use `lowerCamelCase`.  They
+`Variables, properties and function names` should use `lowerCamelCase`.  They
 should also be descriptive. Single character variables and uncommon
 abbreviations should generally be avoided.
 
@@ -377,7 +377,7 @@ let isPercentage = function(val) {
 }
 ```
 
-Or for this particular example it may also be fine to shorten things even
+Or for this particular example, it may also be fine to shorten things even
 further:
 
 ```js
@@ -390,7 +390,7 @@ let isPercentage = function(val) {
 ### Name your closures
 
 Feel free to give your closures a name. It shows that you care about them, and
-will produce better stack traces, heap and cpu profiles.
+will produce better stack traces, heap and CPU profiles.
 
 *Right:*
 
@@ -412,7 +412,7 @@ req.on('end', function() {
 
 ### No nested closures
 
-Use closures, but don't nest them. Otherwise your code will become a mess.
+Use closures, but don't nest them. Otherwise, your code will become a mess.
 
 *Right:*
 
@@ -483,8 +483,8 @@ User.findOne({ name: 'foo' }).populate('bar')
 
 ### Use slashes for comments
 
-Use slashes for both single line and multi line comments. Try to write
-comments that explain higher level mechanisms or clarify difficult
+Use slashes for both single line and multi-line comments. Try to write
+comments that explain higher-level mechanisms or clarify difficult
 segments of your code. Don't use comments to restate trivial things.
 
 *Right:*
@@ -531,7 +531,7 @@ if (isSessionValid) {
 
 ### Requires At Top
 
-Always put requires at top of file to clearly illustrate a file's dependencies. Besides giving an overview for others at a quick glance of dependencies and possible memory impact, it allows one to determine if they need a package.json file should they choose to use the file elsewhere.
+Always put requires at top of the file to clearly illustrate a file's dependencies. Besides giving an overview for others at a quick glance of dependencies and possible memory impact, it allows one to determine if they need a package.json file should they choose to use the file elsewhere.
 
 ### Getters and setters
 
