@@ -1,11 +1,11 @@
 # Mock-Ups
 
 [Join Game Mock-Ups
-](Join-Game-Mock-Ups
+](#join-game-mock-ups
 )
 
 [Game Board
-](Game-Board
+](#game-board
 )
 
 ## Create Game Mock-Ups
