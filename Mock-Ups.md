@@ -5,7 +5,7 @@
 1. __Create Game Page__
 
   ![Create game](images/001a.jpg)
-
+  
 *  __message for invalid Game name__
 
   ![Create game](images/001b.jpg)

@@ -5,7 +5,7 @@
   ### State
     * Running Games
 
-  ### Behavior
+  ### behaviour
     * Create Game
     * Get Available Games
     * Does Game Exist
@@ -21,7 +21,7 @@
     * Turn
     * Status
 
-  ### Behavior
+  ### behaviour
     * Generate Cells
     * Generate Path
     * Add Player
@@ -44,7 +44,7 @@
     * Path
     * Event Emitter
 
-  ### Behavior
+  ### behaviour
     * Move Coin
     * Get Movable Coins
     * Set Coin Position
@@ -58,7 +58,7 @@
     * Position
     * Event Emitter
 
-  ### Behavior
+  ### behaviour
     * Get Position
     * Set Position
     * Get Color
@@ -70,7 +70,7 @@
   ### State
     * Cells
 
-  ### Behavior
+  ### behaviour
     * Get Next Position
     * Change Coin Position
 
@@ -81,7 +81,7 @@
     * Current Player Id
     * Current Player Chances
 
-  ### Behavior
+  ### behaviour
     * Update Current Player
     * Increase Chance
     * Decrease Chance
@@ -92,7 +92,7 @@
     * Id
     * Coins
 
-  ### Behavior
+  ### behaviour
     * Add Coin
 
 ## Safe Cell _(extends Cell)_
@@ -101,7 +101,7 @@
     * Id
     * Coins
 
-  ### Behavior
+  ### behaviour
     * Add Coin
     * Remove Coin
 
@@ -111,7 +111,7 @@
     * Id
     * Coins
 
-  ### Behavior
+  ### behaviour
     * Add Coin
     * Remove Coin
     * Kill Coin
@@ -122,7 +122,7 @@
     * Id
     * Coins
 
-  ### Behavior
+  ### behaviour
     * Add Coin
     * Get Number Of coins
 
@@ -132,7 +132,7 @@
     * Id
     * Coins
 
-  ### Behavior
+  ### behaviour
     * Add Coin
     * Remove Coin
 
