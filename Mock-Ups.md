@@ -1,4 +1,4 @@
-# Mock Ups
+# Mock-Ups
 
 [Create Game Mock Ups](#Create-Game-Mock-Ups)
 
@@ -20,7 +20,7 @@
 
   ![Create game](images/001b.jpg)
 
-3. __waiting for opponent palyers to join__
+3. __waiting for opponent players to join__
 
   ![Waiting Page](images/002.jpg)
 
