@@ -1,12 +1,9 @@
 # Home page
-[Instructions](Instructions)
-
-[Stories](Stories)
-
-[Models](Models)
-
-[Contribution Guide](Contribution-Guide)
-
+>[Game Instructions](Game-Instructions)<br>
+[Models](Models)<br>
+[Flow Chart](Flow-Chart)<br>
+[Contributors](Contributors)<br>
+[Contribution Guide](Contribution-Guide)<br>
 [Code styling guide](Code-Styling-Guide)
 
 
