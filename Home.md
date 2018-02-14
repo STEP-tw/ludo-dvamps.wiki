@@ -1,6 +1,5 @@
 # Home page
 >[Game Instructions](Game-Instructions)<br>
-[Stories](Stories)<br>
 [Models](Models)<br>
 [Flow Chart](Flow-Chart)<br>
 [Contributors](Contributors)<br>
