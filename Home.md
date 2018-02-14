@@ -1,5 +1,5 @@
 # Home page
-[Instructions](Instructions)
+[Game Instructions](Game-Instructions)
 
 [Stories](Stories)
 
