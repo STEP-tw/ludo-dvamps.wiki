@@ -39,12 +39,14 @@
 ## Player
 
   ### State
+    * Name
     * Coins
     * Color
     * Path
     * Event Emitter
 
   ### behaviour
+    * Get Name
     * Move Coin
     * Get Movable Coins
     * Set Coin Position
