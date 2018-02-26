@@ -1,17 +1,13 @@
 # Deployment.
 
-## `Requirements.`
-
-### 
-
 ## `Two ways of deploying ludo app on heroku.`
  
-### 1. By heroku CLI.
-### 2. Via github repository.
+  1. By heroku CLI.
+  2. Via github repository.
 
 ### `Via Github Repository.`
 
-Requirement.
+Requirements.
 
 A active heroku account.<br>
 A active github account.<br>
