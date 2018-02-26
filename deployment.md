@@ -22,7 +22,7 @@ A repository on github having all files of ludo app.
   ![select-name](images/availableName.png)
 4. Click on create app.
 5. Select connect to github.
-  ![connect-to-github](images/connectToGitHub.png)
+  ![connect-to-github](images/connectToGItHub.png)
 6. Link your github account with heroku.
 7. Enter the name of your app github repository.
   ![enterRepoName.png](images/enterRepoName.png)
