@@ -13,7 +13,7 @@ A active heroku account.<br>
 A active github account.<br>
 A repository on github having all files of ludo app.
 
-## Steps Involve in deploying via github repository.
+## `Steps Involve in deploying via github repository.`
 
 1. Login to heroku account via browser.
 2. Go to dash board.
