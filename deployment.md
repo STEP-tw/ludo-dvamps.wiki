@@ -43,5 +43,15 @@ A repository on github having all files of ludo app.<br>
 Node
 Heroku CLI install on your machine.
 
+### `Steps Involve in deploying via heroku cli.`
 
+1. While create app, select heroku cli method.
+  ![heroku-cli](images/cli.png)
+2. Go to your local repository of app.
+3. Login to your heroku CLI using <br>
+    `heroku login` command on terminal.
+4. Connect your local repository to heroku using <br>
+    `heroku git:remote -a YOUR_APP_NAME`.
+5. Now push your repository by running this command.
+    `git push heroku master`
 
