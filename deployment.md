@@ -13,7 +13,7 @@ A active heroku account.<br>
 A active github account.<br>
 A repository on github having all files of ludo app.
 
-## Steps Involve in deploying via github repository.
+### `Steps Involve in deploying via github repository.`
 
 1. Login to heroku account via browser.
 2. Go to dash board.
@@ -22,7 +22,7 @@ A repository on github having all files of ludo app.
   ![select-name](images/availableName.png)
 4. Click on create app.
 5. Select connect to github.
-  ![connect-to-github](images/connectToGitHub.png)
+  ![connect-to-github](images/connectToGItHub.png)
 6. Link your github account with heroku.
 7. Enter the name of your app github repository.
   ![enterRepoName.png](images/enterRepoName.png)
