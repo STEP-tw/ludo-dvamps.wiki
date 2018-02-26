@@ -45,13 +45,7 @@ Heroku CLI install on your machine.
 
 ### `Steps Involve in deploying via heroku cli.`
 
-1. While create app, select heroku cli method.
-  ![heroku-cli](images/cli.png)
-2. Go to your local repository of app.
-3. Login to your heroku CLI using <br>
-    `heroku login` command on terminal.
-4. Connect your local repository to heroku using <br>
-    `heroku git:remote -a YOUR_APP_NAME`.
-5. Now push your repository by running this command.
-    `git push heroku master`
-
+1. Run `heroku login` command from your terminal to login to heroku CLI.
+2. Run `heroku create APP-Name` to create app.
+3. Run `git push heroku master --no-verify` to push your repository to heroku github.
+4. Run `heroku open` command to open your app on your default web browser.
