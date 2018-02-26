@@ -9,9 +9,9 @@
 
 Requirements.
 
-A active heroku account.<br>
-A active github account.<br>
-A repository on github having all files of ludo app.
+An active heroku account.<br>
+An active github account.<br>
+An repository on github having all files of ludo app.
 
 ### `Steps Involve in deploying via github repository.`
 
@@ -37,11 +37,8 @@ A repository on github having all files of ludo app.
 
 Requirements.
 
-A active heroku account.<br>
-A active github account.<br>
-A repository on github having all files of ludo app.<br>
-Node
-Heroku CLI install on your machine.
+An active heroku account.<br>
+Heroku CLI installed on your machine.
 
 ### `Steps Involve in deploying via heroku cli.`
 
