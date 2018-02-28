@@ -10,58 +10,58 @@
 
 - Create Game:
 
-       User can Create or Host a Game and with a unique name to play Ludo
+       User can create or host a game with a unique name to play Ludo
 
 - Joining a game:
 
-       User Can Join a Game From The List Of Created Games.
+       User can join a game from the list of created games.
 
 - Hosting Multiple Games:
      
-       Multiple Games Can be Created and Played At a time.
+       Multiple games can be created and played at a time.
 
 - Dice Roll:
 
-       After Game Starts, User Can Roll The Dice On His Turn.
+       After game starts, user can roll the dice, provided user is current player.
 
 - Moving Coin:
 
-       After rolling The Dice, User Can Move The Coin According The Dice Face He Gets.
+       After rolling the dice, user can move the coin cccording to the move got on the dice.
 
 - Killing a Coin:
 
-       User Can Kill Other Player's Coins, By Moving Coin Into That Cell.
+       User can kill other player's coins, by moving its coin into that cell provided that cell is unsafe cell.
 
 
 ## **Fixes:**
 
 - Game Name
 
-       Game Accepts Game Name with Spaces and Symbols
+       App accepts game name with spaces and symbols.
 
 - Showing Dice Properly
 
-       When A Player Gets His Turn Then Dice Will Be Shown To User Without Blinking at First.
+       When a player gets his turn then dice will be shown to user without blinking at first.
 
 - Prepending Changes In Activity Log
 
-       Instead Of Reloading The Whole Activity Log, Only the Changes Are been Prepended To It.
+       Instead of reloading the whole activity log, only the changes are been prepended to activity log.
 
 - Positioning Of Coins
 
-       Coins Are Positioned To The Center Of The Cell.
+       Coins are positioned to the center of the cell.
 
 - Overlap Of Coins in a Cell
 
-       Coins Of Different Players Are Not Being Overlapped With Each Other  In a Single Cell.
+       Coins of different players are not being overlapped with each other  in a single cell.
 
 - Showing Dice For Current Player
 
-       Dice Will Be Only Shown the Current Player.
+       Dice will be shown only to the current player.
 
 - Showing Board Page After Game Starts
 
-       Board Will Be Shown to Players Only After The Game Starts.
+       Board will be shown to players only after the game starts.
 
 - Colors On Board
 
@@ -70,8 +70,8 @@
 
 - Highlighting Coin's Next Position.
        
-       After Player Rolls The Dice, Player will click on a Movable Coins, then The Next Position Of Coin Will 
-       Be Highlighted and On the Second Click On Coin Moves It To that Position.
+       After player rolls the dice, player will click on a movable coins, then the next position of coin will 
+       be highlighted and on the second click on coin moves it to that position.
 
 
 
