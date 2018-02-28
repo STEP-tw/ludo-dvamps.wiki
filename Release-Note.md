@@ -1,4 +1,6 @@
 #  LUDO
+ ### v 1.0.0
+ #### **Release Date:** 28-02-2018
 
 **Release Features:**
 
