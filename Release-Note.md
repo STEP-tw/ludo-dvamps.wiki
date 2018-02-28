@@ -56,7 +56,8 @@
 
 - Overlap Of Coins in a Cell
 
-       Coins of different players are not being overlapped with each other  in a single cell.
+       Coins of different players are not being overlapped with each other  in a 
+       single cell.
 
 - Showing Dice For Current Player
 
