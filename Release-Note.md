@@ -47,7 +47,8 @@
 
 - Prepending Changes In Activity Log
 
-       Instead of reloading the whole activity log, only the changes are been prepended to activity log.
+       Instead of reloading the whole activity log, only the changes are been prepended 
+       to activity log.
 
 - Positioning Of Coins
 
@@ -72,8 +73,9 @@
 
 - Highlighting Coin's Next Position.
        
-       After player rolls the dice, player will click on a movable coins, then the next position
-       of coin will be highlighted and on the second click on coin moves it to that position.
+       After player rolls the dice, player will click on a movable coins, then the 
+       next position of coin will be highlighted and on the second click on coin 
+       moves it to that position.
 
 
 
