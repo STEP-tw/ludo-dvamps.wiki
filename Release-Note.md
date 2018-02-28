@@ -31,7 +31,8 @@
 
 - Killing a Coin:
 
-       User can kill other player's coins, by moving its coin into that cell provided that cell is unsafe cell.
+       User can kill other player's coins, by moving its coin into that cell 
+       provided that cell is unsafe cell.
 
 
 ## **Fixes:**
@@ -71,8 +72,8 @@
 
 - Highlighting Coin's Next Position.
        
-       After player rolls the dice, player will click on a movable coins, then the next position of coin will 
-       be highlighted and on the second click on coin moves it to that position.
+       After player rolls the dice, player will click on a movable coins, then the next position
+       of coin will be highlighted and on the second click on coin moves it to that position.
 
 
 
