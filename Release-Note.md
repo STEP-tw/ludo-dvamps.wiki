@@ -63,3 +63,7 @@
        Board Will Be Shown to Players Only After The Game Starts.
 
 - Colors On Board
+
+## **Dropped Out Features**
+
+- Highlighting Coin's Next Position.
