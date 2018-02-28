@@ -2,10 +2,11 @@
  ### v 1.0.0
  #### **Release Date:** 28-02-2018
 
-**Introduction:**
-   Ludo (from Latin ludo, "I play") is a strategy board game for two to four[a] players, in which the players race their four tokens from start to finish according to the rolls of a single die. Like other cross and circle games, Ludo is derived from the Indian game Pachisi, but simpler.
+## **Introduction:**
 
-**Release Features:**
+**Ludo (from Latin ludo, "I play") is a strategy board game for two to four[a] players, in which the players race their four tokens from start to finish according to the rolls of a single die. Like other cross and circle games, Ludo is derived from the Indian game Pachisi, but simpler.**
+
+## **Release Features:**
 
 - Create Game:
 
@@ -31,7 +32,7 @@
 
        User Can Kill Other Player&#39;s Coins, By Moving Coin Into That Cell.
 
-**Fixes:**
+## **Fixes:**
 
 - Game Name
 
@@ -62,7 +63,3 @@
        Board Will Be Shown to Players Only After The Game Starts.
 
 - Colors On Board
-
-**Known Issues and Problems:**
-
-LUDO requires Chrome to show Board Neatly. Go to [https://www.google.co.in/chrome/](https://www.google.co.in/chrome/) to get the latest version of Chrome.
