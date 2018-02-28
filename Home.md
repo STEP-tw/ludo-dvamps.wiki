@@ -2,7 +2,7 @@
 >[Game Instructions](Game-Instructions)<br>
 [Models](Models)<br>
 [Mock-Ups](Mock-Ups)<br>
-[User Journey](User Journey)<br>
+[User Journey](User-Journey)<br>
 [Flow Chart](Flow-Chart)<br>
 [Contributors](Contributors)<br>
 [Contribution Guide](Contribution-Guide)<br>
