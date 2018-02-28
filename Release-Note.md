@@ -71,3 +71,4 @@
        After Player Rolls The Dice, Player will click on a Movable Coins, 
        then The Next Position Of Coin Will Be Highlighted and On the Second 
        Click On Coin Moves It To that Position.
+## [Game Instructions](Game-Instructions)
