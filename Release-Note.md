@@ -26,7 +26,7 @@
 
 - Moving Coin:
 
-       After rolling the dice, user can move the coin cccording to the move got on the dice.
+       After rolling the dice, user can move the coin acccording to the move <br> got on the dice.
 
 - Killing a Coin:
 
