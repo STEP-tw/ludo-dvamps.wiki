@@ -43,12 +43,13 @@
 
 - Showing Dice Properly
 
-       When a player gets his turn then dice will be shown to user without blinking at first.
+       When a player gets his turn then dice will be shown to user without blinking 
+       at first.
 
 - Prepending Changes In Activity Log
 
-       Instead of reloading the whole activity log, only the changes are been prepended 
-       to activity log.
+       Instead of reloading the whole activity log, only the changes are been 
+       prepended to activity log.
 
 - Positioning Of Coins
 
