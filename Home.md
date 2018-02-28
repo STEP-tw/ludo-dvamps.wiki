@@ -7,7 +7,8 @@
 [Contributors](Contributors)<br>
 [Contribution Guide](Contribution-Guide)<br>
 [Code styling guide](Code-Styling-Guide)<br>
-[Deployment](Deployment)
+[Deployment](Deployment)<br>
+[Release Note](Release-Note)
 
 
 
