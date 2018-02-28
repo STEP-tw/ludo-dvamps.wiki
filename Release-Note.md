@@ -26,11 +26,12 @@
 
 - Moving Coin:
 
-       After rolling The Dice, User Can Move The Coin According The Dice Face  He Gets.
+       After rolling The Dice, User Can Move The Coin According The Dice Face He Gets.
 
 - Killing a Coin:
 
-       User Can Kill Other Player&#39;s Coins, By Moving Coin Into That Cell.
+       User Can Kill Other Player's Coins, By Moving Coin Into That Cell.
+
 
 ## **Fixes:**
 
@@ -64,11 +65,14 @@
 
 - Colors On Board
 
+
 ## **Dropped Out Features**
 
 - Highlighting Coin's Next Position.
        
-       After Player Rolls The Dice, Player will click on a Movable Coins, 
-       then The Next Position Of Coin Will Be Highlighted and On the Second 
-       Click On Coin Moves It To that Position.
+       After Player Rolls The Dice, Player will click on a Movable Coins, then The Next Position Of Coin Will 
+       Be Highlighted and On the Second Click On Coin Moves It To that Position.
+
+
+
 ## [Game Instructions](Game-Instructions)
