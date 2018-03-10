@@ -48,26 +48,28 @@
 
  ![LUDO - Game Setup](images/gameBoard.png)
 
- 2. After rolling a dice, Player should know about his/her movable  coins.
+ 2. After rolling a dice, Player should know about his/her movable coins.
 
  ![LUDO - Game Setup](images/movableCoin.png)
 
- 3. After clicking on a coin, coin's next position should be highlighted then player can know that where that coin will go.
+ 3. After clicking on a coin, coin's next position should be highlighted then a player can know that where that coin will go.
 
  ![LUDO - Game Setup](images/nextPos.png)
 
- 4. Double coin will be movable only on even number of dice.
+ 4. A double coin will be movable only on the even number of dice.
 
  ![LUDO - Game Setup](images/nextPos1.png)
 
- 5. If coin's next position is occupied by opponent's coin, then after moving current player's coin, opponent's coin will go to it's yard.
+ 5. If coin's next position is occupied by opponent's coin, then after moving current player's coin, opponent's coin will go to its yard.
   >Before moving the coin
- ![LUDO - Game Setup](images/beforekill.png)
+ 
+![LUDO - Game Setup](images/beforekill.png)
 
  >After moving the coin
- ![LUDO - Game Setup](images/afterkill.png)
+ 
+![LUDO - Game Setup](images/afterkill.png)
 
 ## Win
 
-  > If players all coins reach to home cell position
+  > If players all coins reach the home cell position
   then that player will win.
