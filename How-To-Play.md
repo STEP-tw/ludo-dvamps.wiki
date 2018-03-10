@@ -61,11 +61,8 @@
  ![LUDO - Game Setup](images/nextPos1.png)
 
  5. If coin's next position is occupied by opponent's coin, then after moving current player's coin, opponent's coin will go to its yard.
-  >Before moving the coin
  
 ![LUDO - Game Setup](images/beforekill.png)
-
- >After moving the coin
  
 ![LUDO - Game Setup](images/afterkill.png)
 
